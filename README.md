@@ -26,7 +26,7 @@ This repository contains both the pre-compiled executable and the full open-sour
 | File / Folder | Description |
 |---------------|-------------|
 | `wkit.exe` | **Pre-compiled executable**. Ready to run on Windows x64. No installation required. |
-| `src/` (or root) | **Source code**. The complete C++ WinAPI project (`main.cpp`) to build and modify the explorer. |
+| `Wkit Explorer Remastered/` (or root) | **Source code**. The complete C++ WinAPI project to build and modify the explorer. |
 | `README.md` | This documentation file. |
 
 ---
